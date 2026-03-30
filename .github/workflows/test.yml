@@ -1,4 +1,4 @@
-name: PR Test CI 
+name: PR Test CI 2
 
 # 触发条件：当 Pull Request 被创建/更新时
 on:
